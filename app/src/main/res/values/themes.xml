@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MUDANÇA: O tema agora herda de Theme.SplashScreen -->
+    <style name="Theme.NbaApp" parent="Theme.SplashScreen">
+        <!-- Cor de fundo da splash screen -->
+        <item name="windowSplashScreenBackground">@color/white</item>
+        <!-- Ícone que aparecerá no centro (opcional) -->
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_placeholder_ball</item>
+        <!-- Tema a ser usado APÓS a splash screen -->
+        <item name="postSplashScreenTheme">@style/Theme.NbaApp.Base</item>
+    </style>
+
+    <!-- Tema base do seu aplicativo (pode ser bem simples) -->
+    <style name="Theme.NbaApp.Base" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
